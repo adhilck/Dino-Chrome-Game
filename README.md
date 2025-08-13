@@ -104,12 +104,3 @@ Contributions are welcome!
 
 ---
 
-## 📜 License
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
-
----
-
-## 📬 Contact
-**Author:** Your Name  
-**GitHub:** [@your-username](https://github.com/your-username)  
-**Email:** your.email@example.com
